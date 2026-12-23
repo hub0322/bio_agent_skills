@@ -1,0 +1,4 @@
+sample	contigs_fa
+Strain-A	results/03_assembly/Strain-A/contigs.fa
+Strain-B	results/03_assembly/Strain-B/contigs.fa
+Strain-C	results/03_assembly/Strain-C/contigs.fa

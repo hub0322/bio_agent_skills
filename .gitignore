@@ -1,0 +1,23 @@
+# 敏感信息与本地环境
+.env
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+*.bak*
+
+# 原始数据、运行输出与日志（切勿提交）
+/rawdata/
+/results/
+/logs/
+/scripts/
+*.fq
+*.fq.gz
+*.fastq
+*.fastq.gz
+*.bam
+*.gff
+*.gbk
+*.fna
+*.faa
+*.trimlog
